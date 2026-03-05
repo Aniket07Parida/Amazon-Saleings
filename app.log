@@ -1,0 +1,14 @@
+2026-03-05 14:18:08,069 - INFO - logging system started sucessfully
+2026-03-05 14:18:18,793 - INFO - Completed the processing
+2026-03-05 14:18:21,013 - INFO - Completed the processing
+2026-03-05 14:18:23,398 - INFO - Completed the processing
+2026-03-05 14:18:23,398 - INFO - Total taking time: 6.99 seconds
+2026-03-05 14:18:47,115 - INFO - No duplicates found in table Amazon_Sale_Report
+2026-03-05 14:18:50,643 - INFO - No duplicates found in table Location
+2026-03-05 14:18:53,072 - INFO - No duplicates found in table Products
+2026-03-05 14:19:23,922 - INFO - Top 10 best-selling products retrieved
+2026-03-05 14:19:24,731 - INFO - Citys are capitalization
+2026-03-05 14:19:30,088 - INFO - Total Sales by city
+2026-03-05 14:19:34,540 - INFO - Total sales calculate by states
+2026-03-05 14:20:01,652 - INFO - Monthly sales is successfuly getting
+2026-03-05 14:33:19,301 - INFO - logging system started sucessfully
